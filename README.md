@@ -34,7 +34,7 @@ Data cleaning is a critical step in the data analysis workflow, ensuring that da
 
 | File | Description |
 |------|-------------|
-| [Bike_Sales_Prepare_Before.6_.xlsx](./Bike_Sales_Prepare_Before.6_.xlsx) | Original raw dataset |
+| [Bike_Sales_Prepare_Before.6_.xlsx](Bike_Sales_Prepare_Before.6_) | Original raw dataset |
 | [Bike_Sales_Prepare_After.6_.xlsx](Bike_Sales_Prepare_After.6_) | Cleaned dataset after preprocessing |
 ## 🔍 Data Cleaning Tasks Performed
 
